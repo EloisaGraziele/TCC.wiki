@@ -11,4 +11,4 @@ O Sistema de Presença foi testado com os seguintes softwares:
 - WSL Ubuntu
 -Docker
 
-[Para clonar e rodar o projeto, clique aqui](Como-clonar-e-rodar-projeto)
+Para clonar e rodar o projeto, [clique aqui](Como-clonar-e-rodar-projeto)
