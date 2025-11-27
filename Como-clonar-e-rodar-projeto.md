@@ -31,7 +31,7 @@ Instale as dependências do Node.js:
 ```
 ./vendor/bin/sail npm install
 ```
-Faça a execução das migrações do banco
+Faça a execução das migrações do banco:
 
 ```
 ./vendor/bin/sail artisan migrate
