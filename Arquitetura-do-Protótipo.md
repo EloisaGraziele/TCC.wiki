@@ -1,1 +1,1 @@
-![Sistema de presença](https://github.com/user-attachments/assets/a0a58a76-79ac-45b9-867a-0e26f2c5ad96)
+<img src="https://github.com/user-attachments/assets/a0a58a76-79ac-45b9-867a-0e26f2c5ad96" alt="Sistema de presença" style="width: auto; height: auto;" />
