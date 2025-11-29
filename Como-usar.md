@@ -1,6 +1,6 @@
 ## Como usar
 
-O aluno aproxima o crachá do leito, se for lido acende uma luz verde se ouve erro a vermelha e acionada. Esse sistema e dividido em três partes, que tem suas fusões e acesso essas são
+O aluno aproxima o crachá do leito, se for lido acende uma luz verde se ouve erro a vermelha e acionada. Esse sistema e dividido em três partes, que tem suas fusões e acessos e essas são:
 
 
 * Usuário: Consegue ter acesso a presenças dos alunos cadastrados em seu nome. Para saber como usar as funcionalidade de usuário clique [aqui](url)
