@@ -3,7 +3,7 @@
 O aluno aproxima o crachá do leito, se for lido acende uma luz verde se ouve erro a vermelha e acionada. Esse sistema e dividido em três partes, que tem suas fusões e acessos e essas são:
 
 
-* Usuário: Consegue ter acesso a presenças dos alunos cadastrados em seu nome. Para saber como usar as funcionalidade de usuário clique [aqui](url)
+* Usuário: Consegue ter acesso a presenças dos alunos cadastrados em seu nome. Para saber como usar as funcionalidade de usuário clique [aqui](https://github.com/EloisaGraziele/TCC.wiki.git)
 
 * Secretária: Tem a maior parte das funcionalidades do sistema, ela pode visualizar e imprimir presença das turmas, visualizar a presença dos alunos individualmente, cadastra e visualizar as turmas, dispositivo e alunos, gera e imprimir os crachás dos alunos, ela pode edita calendário incluindo feriados ou dias letivos, além de poder criar alertas personalizados. Para saber como usar as funcionalidades de secretária clique [aqui](url)
 
