@@ -1,12 +1,12 @@
 ## Como usar
+O aluno aproxima o crachá do leitor. Se for lido corretamente, a luz verde acende. Caso haja erro, a luz vermelha é acionada. O sistema é dividido em três partes, que possuem diferentes acessos e funcionalidades:
 
-O aluno aproxima o crachá do leito, se for lido acende uma luz verde se ouve erro a vermelha e acionada. Esse sistema e dividido em três partes, que tem suas fusões e acessos e essas são:
+* Usuário: O usuário pode acessar as presenças dos alunos cadastrados em seu nome. Para saber como utilizar as funcionalidades do usuário, clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Usu%C3%A1rio).
+
+* Secretaria: A tela de Secretaria possui a maioria das funcionalidades do sistema. A secretária pode visualizar e imprimir as presenças das turmas, consultar as presenças individuais dos alunos, cadastrar e gerenciar turmas, dispositivos e alunos, gerar e imprimir os crachás dos alunos, além de editar o calendário (incluindo feriados e dias letivos). Também pode criar alertas personalizados. Para saber mais sobre as funcionalidades disponíveis na Secretaria, [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Secretaria).
+
+* Admin: O administrador é responsável por gerenciar o sistema. Ele pode cadastrar secretárias, excluir acessos, mudar senhas e outras informações. Também pode visualizar todos os usuários e as crianças sob sua responsabilidade, criar calendários e editar e visualizar as mudanças. Para saber como utilizar as funcionalidades de admin, clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Admin).
+
+Para obter mais detalhes sobre como utilizar o sistema, consulte os links acima.
 
 
-* Usuário: Consegue ter acesso a presenças dos alunos cadastrados em seu nome. Para saber como usar as funcionalidade de usuário clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Usu%C3%A1rio)
-
-* Secretária: Tem a maior parte das funcionalidades do sistema, ela pode visualizar e imprimir presença das turmas, visualizar a presença dos alunos individualmente, cadastra e visualizar as turmas, dispositivo e alunos, gera e imprimir os crachás dos alunos, ela pode edita calendário incluindo feriados ou dias letivos, além de poder criar alertas personalizados. Para saber como usar as funcionalidades de secretária clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Secretaria)
-
-* Admin: E responsável por gerenciar o sistema, faz o cadastro de secretaria podendo excluir acesso ou mudar senha ou outras informações, também pode visualizar todos os usuários e quais crianças ele são responsáveis, cria calendários e consegue editar e visualizar as mudanças. Para saber como usar as funcionalidade de admin clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar-Admin)
-
-Para entender melhor como utilizar esse sistema entre nos links acima.
