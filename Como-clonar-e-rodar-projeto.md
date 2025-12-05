@@ -45,7 +45,7 @@ Para iniciar o sistema _web_, digite no seu navegador de internet:
 ```
 http://localhost:8080
 ```
-Para mais informações de como usar o sistema, clique [aqui](https://github.com/felurye/ifgaccess/wiki/Como-usar).
+Para mais informações de como usar o sistema, clique [aqui](https://github.com/EloisaGraziele/TCC/wiki/Como-usar).
 
 
 
