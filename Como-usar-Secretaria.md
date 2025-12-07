@@ -2,15 +2,15 @@
 
 Para acessar a pagina de Secretária, não e necessário realizar cadastro pois ele só pode ser feito por admin, e basca clicar no botão secretária e realizar o login.
 
-<img src="https://github.com/user-attachments/assets/e8eb6e32-865b-45ee-a9f5-8df8aedc9f1d" style="width: auto; height: auto;" />
+<img src="https://github.com/user-attachments/assets/e1b7023a-61f7-4a03-acd7-b87720aedb5f" style="width: auto; height: auto;" />
 
 Em secretária será exibido o menu, a primeira opção e a página frequência (turma), nesta página a secretária deve digitar ano, turma, data de inicio, data de fim, e clicar em pesquisar vai aparecer as frequências dos alunos desta turma no período de tempo escolhido. Se necessário tem a opção de imprimir onde aparece somente a tabela pesquisada.
 
-<img src="https://github.com/user-attachments/assets/84532b32-bf5a-4a38-bace-c67e8a94998a" style="width: auto; height: auto;" />
+<img src="https://github.com/user-attachments/assets/d3c0ee50-f6d1-452b-8c30-05e1353d3695" style="width: auto; height: auto;" />
 
-A próxima página do menu e a frequência (turma), nela a secretária pode pesquisar a presença de cada aluno separadamente, basta preencher o nome do aluno, cpf, data inicio e data fim e visualizar a presença.
+A próxima página do menu e a frequência (Aluno), nela a secretária pode pesquisar a presença de cada aluno separadamente, basta preencher o nome do aluno, cpf, data inicio e data fim e visualizar a presença.
 
-<img style="width: auto; height: auto;"  src="https://github.com/user-attachments/assets/7e1d2f85-7add-4624-a227-8d844178d605" />
+<img style="width: auto; height: auto;"  src="https://github.com/user-attachments/assets/79360228-2279-4d04-a63f-f597ca7f86c2" />
 
 Na terceira página tem o gerenciar aluno, onde onde pode editar, acessar o crachá, gerar um novo crachá, ou mudar o status do aluno em caso de aluno que não está mais matriculado na escola. para isso basta colocar nome ou cpf de aluno e clicar no botão pesquisar, o nome do aluno vai aparecer na tabela alunos encontrados onde na parte de ações pode escolher o botão que for necessário.
 
