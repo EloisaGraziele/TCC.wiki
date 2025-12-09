@@ -1,1 +1,2 @@
-<img src="https://github.com/user-attachments/assets/54665bb6-9c8d-4a62-a02b-8d5af940ca35" alt="Sistema de presença" style="width: auto; height: auto;" />
+<img src="https://github.com/user-attachments/assets/588c94db-4728-4291-8643-366852f18202" alt="Sistema de presença" style="width: auto; height: auto;" />
+
