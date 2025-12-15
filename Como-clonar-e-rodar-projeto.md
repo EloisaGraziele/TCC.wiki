@@ -1,9 +1,13 @@
 ##  Clonar e rodar o projeto
 
-Primeiro faça o clone do projeto e depois entre na pasta para acessá-lo. No terminal digite:
+Primeiro faça o clone do projeto:
 ```
-git clone [URL_DO_SEU_REPOSITORIO]
-cd sistema-presenca
+git clone https://github.com/EloisaGraziele/TCC.git
+```
+
+Entre na pasta para acessá-lo. No terminal digite:
+```
+cd TCC
 ```
 
 Copie o arquivo de exemplo de configuração e crie o arquivo .env com suas variáveis de ambiente:
